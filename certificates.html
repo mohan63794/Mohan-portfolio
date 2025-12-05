@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Certificates - Mohan</title>
+    <link rel="icon" type="image/png" href="IMG_5379.jpg">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <a href="index.html" class="logo">Mohan</a>
+</header>
+
+<section class="certificates-page" style="padding-top:120px;">
+    <h2 class="section-title">My Certificates</h2>
+
+    <div class="cert-grid">
+
+        <div class="cert-card">
+            <img src="c1.jpg" alt="Certificate 1" onclick="openImage(this.src)">
+            <p>ORACLE AI</p>
+        </div>
+
+        <div class="cert-card">
+            <img src="c2.jpg" alt="Certificate 2" onclick="openImage(this.src)">
+            <p>ORACLE</p>
+        </div>
+
+        <div class="cert-card">
+            <img src="c3.jpg" alt="Certificate 3" onclick="openImage(this.src)">
+            <p>Java Bootcamp</p>
+        </div>
+
+        <div class="cert-card">
+            <img src="c4.jpg" alt="Certificate 4" onclick="openImage(this.src)">
+            <p>AI</p>
+        </div>
+
+        
+
+    </div>
+
+    <div class="cert-popup" id="certPopup">
+    <span id="closePopup">&times;</span>
+    <img id="popupImg" src="">
+</div>
+
+
+    <div style="margin-top: 40px; text-align: center;">
+        <a href="index.html#certificates" class="btn">Back to Certificates Section</a>
+    </div>
+</section>
+
+<!-- Image Popup Modal -->
+<div id="popup" class="popup" onclick="closeImage()">
+    <span class="close">&times;</span>
+    <img id="popup-img">
+</div>
+
+
+
+<footer>
+    <p>© 2025 Mohan Raj. All Rights Reserved.</p>
+</footer>
+<script src="script.js"></script>
+
+</body>
+</html>
